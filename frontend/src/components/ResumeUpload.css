@@ -1,0 +1,36 @@
+.resume-upload {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 420px;
+  padding: 40px 20px;
+}
+
+.upload-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 14px;
+  padding: 36px;
+  max-width: 680px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(118,75,162,0.14), 0 0 40px rgba(102,126,234,0.06) inset;
+  color: #eaf4ff;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.upload-card h2 { margin: 0 0 8px 0; font-size: 26px; text-shadow: 0 6px 30px rgba(118,75,162,0.14);} 
+.upload-card p { color: rgba(223,238,255,0.8); margin: 0 0 18px 0; }
+
+.file-input-wrapper { position: relative; margin: 22px 0; }
+.file-input { display: none; }
+
+.file-label { display: inline-block; padding: 12px 18px; border-radius: 10px; background: rgba(255,255,255,0.02); border: 1px dashed rgba(118,75,162,0.28); color: #dfeaff; cursor: pointer; }
+.file-label:hover { box-shadow: 0 8px 30px rgba(118,75,162,0.14); }
+
+.upload-btn { background: linear-gradient(90deg,#7c5cff,#66e0ff); color: #041027; padding: 12px 30px; border-radius: 12px; border:none; font-weight:700; cursor:pointer; }
+.upload-btn:hover:not(:disabled) { transform: translateY(-4px); box-shadow: 0 22px 60px rgba(118,75,162,0.18); }
+.upload-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.error-message { color: #ffb3b3; padding: 10px; border-radius: 8px; background: rgba(255,20,60,0.04); margin: 12px 0; }
+.success-message { color: #bff3d6; padding: 10px; border-radius: 8px; background: rgba(80,200,160,0.04); margin: 12px 0; }

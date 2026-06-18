@@ -1,0 +1,63 @@
+.initial-form-shell {
+  position: relative;
+  min-height: auto;
+  padding: 12px 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  color: #e6f0ff;
+}
+
+.neon-backdrop {
+  display: none;
+}
+
+.tiles-container {
+  z-index: 1;
+  display: block;
+  width: min(760px, 100%);
+  max-height: none;
+  overflow: visible;
+  padding: 0;
+}
+
+/* Hide the visual scrollbar but keep scrolling behaviour */
+.tiles-container {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.tiles-container::-webkit-scrollbar { display: none; }
+
+.tile {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  border: 0;
+  color: #e6f0ff;
+}
+
+.floating { transform: none; transition: none; }
+.floating:hover { transform: none; box-shadow: none; }
+
+.form-tile h2 { margin: 0 0 12px 0; }
+.field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.field-grid label { display: flex; flex-direction: column; font-size: 14px; color: #cfe3ff; }
+.field-grid input { margin-top: 8px; padding: 10px 12px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #eaf4ff; }
+
+.file-row { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+.file-row input[type=file] { display:none; }
+.file-label { padding: 10px 14px; border-radius: 8px; background: rgba(255,255,255,0.02); border: 1px dashed rgba(118,75,162,0.35); color: #dfeaff; cursor:pointer; }
+
+.actions { margin-top: 10px; }
+.primary { background: linear-gradient(90deg,#7c5cff,#66e0ff); color: #041027; padding: 10px 18px; border-radius:8px; border:none; font-weight:700; cursor:pointer; }
+
+.info-tile ul { padding-left: 18px; color: #cfe3ff; }
+.tips-tile p { color: #cfe3ff; }
+.error { margin-top: 8px; background: rgba(255,20,60,0.06); color: #ffb3b3; padding: 8px; border-radius:6px; }
+
+/* Responsive */
+@media (max-width: 880px) {
+  .tiles-container { width: 100%; }
+  .field-grid { grid-template-columns: 1fr; }
+}
